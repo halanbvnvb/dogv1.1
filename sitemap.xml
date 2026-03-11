@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://nimble-sundae-0498c5.netlify.app/</loc>
+    <lastmod>2025-02-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nimble-sundae-0498c5.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nimble-sundae-0498c5.netlify.app/"/>
+  </url>
+
+  <url>
+    <loc>https://nimble-sundae-0498c5.netlify.app/services.html</loc>
+    <lastmod>2025-02-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nimble-sundae-0498c5.netlify.app/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nimble-sundae-0498c5.netlify.app/services.html"/>
+  </url>
+
+  <url>
+    <loc>https://nimble-sundae-0498c5.netlify.app/packages.html</loc>
+    <lastmod>2025-02-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nimble-sundae-0498c5.netlify.app/packages.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nimble-sundae-0498c5.netlify.app/packages.html"/>
+  </url>
+
+  <url>
+    <loc>https://nimble-sundae-0498c5.netlify.app/advice.html</loc>
+    <lastmod>2025-02-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nimble-sundae-0498c5.netlify.app/advice.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nimble-sundae-0498c5.netlify.app/advice.html"/>
+  </url>
+
+  <url>
+    <loc>https://nimble-sundae-0498c5.netlify.app/contact.html</loc>
+    <lastmod>2025-02-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://nimble-sundae-0498c5.netlify.app/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nimble-sundae-0498c5.netlify.app/contact.html"/>
+  </url>
+
+</urlset>
